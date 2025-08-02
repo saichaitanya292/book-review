@@ -1,0 +1,11 @@
+playwright
+bs4
+chromadb
+streamlit
+uuid
+speechrecognition
+pyaudio
+beautifulsoup4
+click
+gradio
+openai
